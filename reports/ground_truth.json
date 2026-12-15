@@ -1,0 +1,5090 @@
+{
+  "fps": 12,
+  "scenes": [
+    {
+      "name": "Clean coverage",
+      "kind": "control",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "name": "Brief exposure",
+      "kind": "brief",
+      "start": 3.0,
+      "end": 6.0
+    },
+    {
+      "name": "Occlusion interruption",
+      "kind": "occlusion",
+      "start": 6.0,
+      "end": 9.0
+    },
+    {
+      "name": "Motion blur",
+      "kind": "motion",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "name": "Multiple moving subjects",
+      "kind": "multiple",
+      "start": 12.0,
+      "end": 15.0
+    },
+    {
+      "name": "Poor lighting",
+      "kind": "dark",
+      "start": 15.0,
+      "end": 18.0
+    },
+    {
+      "name": "Small face",
+      "kind": "small",
+      "start": 18.0,
+      "end": 21.0
+    },
+    {
+      "name": "Tracking interruption",
+      "kind": "gap",
+      "start": 21.0,
+      "end": 24.0
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            115,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            118,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            121,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            124,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            127,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            130,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            133,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            136,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            139,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            142,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            145,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            148,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            151,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            154,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            157,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            160,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            163,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            166,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            169,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            172,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            175,
+            126,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            178,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            181,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            184,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            187,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            190,
+            118,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            193,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            196,
+            115,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            199,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            202,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            205,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            208,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            211,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            214,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            217,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "scene": "Clean coverage",
+      "objects": [
+        {
+          "object_id": "0-0",
+          "box": [
+            220,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            115,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            118,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            121,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            124,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            127,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            130,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            133,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            136,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            139,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            142,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            145,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            148,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            151,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            154,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            157,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            160,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            163,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            166,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            169,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            172,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            175,
+            126,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            178,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            181,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            184,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            187,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            190,
+            118,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            193,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            196,
+            115,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            199,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            202,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            205,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            208,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            211,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            214,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            217,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "scene": "Brief exposure",
+      "objects": [
+        {
+          "object_id": "1-0",
+          "box": [
+            220,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            115,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            118,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            121,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            124,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            127,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            130,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            133,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            136,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            139,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            142,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            145,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            148,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            151,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            154,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            157,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            160,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            163,
+            130,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            166,
+            129,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            169,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            172,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            175,
+            126,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            178,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            181,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            184,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            187,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            190,
+            118,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            193,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            196,
+            115,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            199,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            202,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            205,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            208,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            211,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            214,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            217,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "scene": "Occlusion interruption",
+      "objects": [
+        {
+          "object_id": "2-0",
+          "box": [
+            220,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            115,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            118,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            121,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            124,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            127,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            130,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            133,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            136,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            139,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            142,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            145,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            148,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            151,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            154,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            157,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            160,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 124,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            163,
+            130,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            166,
+            129,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            169,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            172,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            175,
+            126,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            178,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 130,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            181,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 131,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            184,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 132,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            187,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 133,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            190,
+            118,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 134,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            193,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 135,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            196,
+            115,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 136,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            199,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            202,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 138,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            205,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 139,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            208,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 140,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            211,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 141,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            214,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 142,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            217,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 143,
+      "scene": "Motion blur",
+      "objects": [
+        {
+          "object_id": "3-0",
+          "box": [
+            220,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            115,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            365,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 145,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            118,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            368,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 146,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            121,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            371,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            124,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            374,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            127,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            377,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 149,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            130,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            380,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 150,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            133,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            383,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 151,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            136,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            386,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 152,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            139,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            389,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 153,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            142,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            392,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 154,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            145,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            395,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 155,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            148,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            398,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 156,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            151,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            401,
+            126,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 157,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            154,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            404,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            157,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            407,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 159,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            160,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            410,
+            122,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 160,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            163,
+            130,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            413,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 161,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            166,
+            129,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            416,
+            119,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 162,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            169,
+            128,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            419,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 163,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            172,
+            127,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            422,
+            116,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 164,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            175,
+            126,
+            93,
+            112
+          ],
+          "exposed": true
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            425,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 165,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            178,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            428,
+            113,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 166,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            181,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            431,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 167,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            184,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            434,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 168,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            187,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            437,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 169,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            190,
+            118,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            440,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 170,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            193,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            443,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 171,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            196,
+            115,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            446,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 172,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            199,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            449,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 173,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            202,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            452,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 174,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            205,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            455,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 175,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            208,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            458,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 176,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            211,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            461,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 177,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            214,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            464,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 178,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            217,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            467,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 179,
+      "scene": "Multiple moving subjects",
+      "objects": [
+        {
+          "object_id": "4-0",
+          "box": [
+            220,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        },
+        {
+          "object_id": "4-1",
+          "box": [
+            470,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 180,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            115,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 181,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            118,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 182,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            121,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 183,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            124,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 184,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            127,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 185,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            130,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 186,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            133,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 187,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            136,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 188,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            139,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 189,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            142,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 190,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            145,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 191,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            148,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 192,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            151,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 193,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            154,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 194,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            157,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 195,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            160,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 196,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            163,
+            130,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 197,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            166,
+            129,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 198,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            169,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 199,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            172,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 200,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            175,
+            126,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 201,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            178,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 202,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            181,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 203,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            184,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 204,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            187,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 205,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            190,
+            118,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 206,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            193,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 207,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            196,
+            115,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 208,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            199,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 209,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            202,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 210,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            205,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 211,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            208,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 212,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            211,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 213,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            214,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 214,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            217,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 215,
+      "scene": "Poor lighting",
+      "objects": [
+        {
+          "object_id": "5-0",
+          "box": [
+            220,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 216,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            87,
+            103,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 217,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            90,
+            104,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 218,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            93,
+            106,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 219,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            96,
+            107,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 220,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            99,
+            108,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 221,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            102,
+            110,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 222,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            105,
+            111,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 223,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            108,
+            112,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 224,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            111,
+            113,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 225,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            114,
+            114,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 226,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            117,
+            114,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 227,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            120,
+            114,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 228,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            123,
+            114,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 229,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            126,
+            114,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 230,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            129,
+            114,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 231,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            132,
+            114,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 232,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            135,
+            113,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 233,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            138,
+            112,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 234,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            141,
+            111,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 235,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            144,
+            110,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 236,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            147,
+            109,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 237,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            150,
+            107,
+            20,
+            25
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 238,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            153,
+            106,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 239,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            156,
+            104,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 240,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            159,
+            103,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 241,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            162,
+            101,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 242,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            165,
+            100,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 243,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            168,
+            98,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 244,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            171,
+            97,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 245,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            174,
+            95,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 246,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            177,
+            94,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 247,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            180,
+            93,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 248,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            183,
+            92,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 249,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            186,
+            92,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 250,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            189,
+            91,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 251,
+      "scene": "Small face",
+      "objects": [
+        {
+          "object_id": "6-0",
+          "box": [
+            192,
+            91,
+            20,
+            25
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 252,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            115,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 253,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            118,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 254,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            121,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 255,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            124,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 256,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            127,
+            125,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 257,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            130,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 258,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            133,
+            128,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 259,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            136,
+            129,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 260,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            139,
+            130,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 261,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            142,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 262,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            145,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 263,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            148,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 264,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            151,
+            131,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 265,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            154,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 266,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            157,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 267,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            160,
+            131,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 268,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            163,
+            130,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 269,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            166,
+            129,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 270,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            169,
+            128,
+            93,
+            112
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 271,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            172,
+            127,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 272,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            175,
+            126,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 273,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            178,
+            124,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 274,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            181,
+            123,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 275,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            184,
+            121,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 276,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            187,
+            120,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 277,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            190,
+            118,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 278,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            193,
+            117,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 279,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            196,
+            115,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 280,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            199,
+            114,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 281,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            202,
+            112,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 282,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            205,
+            111,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 283,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            208,
+            110,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 284,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            211,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 285,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            214,
+            109,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 286,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            217,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    },
+    {
+      "index": 287,
+      "scene": "Tracking interruption",
+      "objects": [
+        {
+          "object_id": "7-0",
+          "box": [
+            220,
+            108,
+            93,
+            112
+          ],
+          "exposed": false
+        }
+      ]
+    }
+  ],
+  "faults": [
+    {
+      "id": "fault-1",
+      "scene": "Brief exposure",
+      "start_frame": 51,
+      "end_frame": 52,
+      "object_id": "1-0",
+      "kind": "brief"
+    },
+    {
+      "id": "fault-2",
+      "scene": "Occlusion interruption",
+      "start_frame": 87,
+      "end_frame": 90,
+      "object_id": "2-0",
+      "kind": "occlusion"
+    },
+    {
+      "id": "fault-3",
+      "scene": "Motion blur",
+      "start_frame": 123,
+      "end_frame": 126,
+      "object_id": "3-0",
+      "kind": "motion"
+    },
+    {
+      "id": "fault-4",
+      "scene": "Multiple moving subjects",
+      "start_frame": 156,
+      "end_frame": 165,
+      "object_id": "4-0",
+      "kind": "multiple"
+    },
+    {
+      "id": "fault-5",
+      "scene": "Poor lighting",
+      "start_frame": 195,
+      "end_frame": 198,
+      "object_id": "5-0",
+      "kind": "dark"
+    },
+    {
+      "id": "fault-6",
+      "scene": "Small face",
+      "start_frame": 226,
+      "end_frame": 238,
+      "object_id": "6-0",
+      "kind": "small"
+    },
+    {
+      "id": "fault-7",
+      "scene": "Tracking interruption",
+      "start_frame": 265,
+      "end_frame": 271,
+      "object_id": "7-0",
+      "kind": "gap"
+    }
+  ],
+  "provenance": "Synthetic moving crops of the NASA Eileen Collins public-domain portrait. One identity; not representative bodycam footage.",
+  "source_image_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+  "manual_face_rectangle": [
+    176,
+    63,
+    95,
+    115
+  ],
+  "seed": "deterministic; no random operations"
+}

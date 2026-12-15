@@ -1,0 +1,964 @@
+{
+  "fps": 12,
+  "frames": [
+    {
+      "index": 0,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 1,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 2,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 3,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 4,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 5,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 6,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 7,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 8,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 9,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 10,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 11,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 12,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "foreground-left",
+          "box": [
+            164,
+            150,
+            135,
+            180
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 21,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 22,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 23,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 24,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 25,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 26,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 27,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 28,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 29,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 30,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-right",
+          "box": [
+            604,
+            174,
+            95,
+            105
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-right",
+          "box": [
+            604,
+            174,
+            95,
+            105
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-right",
+          "box": [
+            604,
+            174,
+            95,
+            105
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-right",
+          "box": [
+            604,
+            174,
+            95,
+            105
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-right",
+          "box": [
+            604,
+            174,
+            95,
+            105
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-right",
+          "box": [
+            604,
+            174,
+            95,
+            105
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 37,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 38,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 39,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 40,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 41,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 42,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 43,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 44,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 45,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 46,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 47,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 48,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 49,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 50,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 51,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-left",
+          "box": [
+            310,
+            166,
+            58,
+            91
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-left",
+          "box": [
+            310,
+            166,
+            58,
+            91
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-left",
+          "box": [
+            310,
+            166,
+            58,
+            91
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "scene": "Licensed office meeting",
+      "objects": [
+        {
+          "object_id": "center-left",
+          "box": [
+            310,
+            166,
+            58,
+            91
+          ],
+          "exposed": true
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 56,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 57,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 58,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 59,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 60,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 61,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 62,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 63,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 64,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 65,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 66,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 67,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 68,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 69,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 70,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 71,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 72,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 73,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 74,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 75,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 76,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 77,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 78,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 79,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 80,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 81,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 82,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 83,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 84,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 85,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 86,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 87,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 88,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 89,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 90,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 91,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 92,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 93,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 94,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 95,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 96,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 97,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 98,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 99,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 100,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 101,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 102,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 103,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 104,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 105,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 106,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 107,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 108,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 109,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 110,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 111,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 112,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 113,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 114,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 115,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 116,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 117,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 118,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 119,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 120,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 121,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 122,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 123,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 124,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 125,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 126,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 127,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 128,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 129,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 130,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 131,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 132,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 133,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 134,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 135,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 136,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 137,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 138,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 139,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 140,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 141,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 142,
+      "scene": "Licensed office meeting",
+      "objects": []
+    },
+    {
+      "index": 143,
+      "scene": "Licensed office meeting",
+      "objects": []
+    }
+  ],
+  "faults": [
+    {
+      "id": "profile",
+      "name": "A brief profile exposure",
+      "start_frame": 12,
+      "end_frame": 20,
+      "box": [
+        164,
+        150,
+        135,
+        180
+      ],
+      "object_id": "foreground-left"
+    },
+    {
+      "id": "front",
+      "name": "A visible face loses its mask",
+      "start_frame": 30,
+      "end_frame": 36,
+      "box": [
+        604,
+        174,
+        95,
+        105
+      ],
+      "object_id": "center-right"
+    },
+    {
+      "id": "turn",
+      "name": "Head turn interrupts detection",
+      "start_frame": 51,
+      "end_frame": 55,
+      "box": [
+        310,
+        166,
+        58,
+        91
+      ],
+      "object_id": "center-left"
+    }
+  ]
+}

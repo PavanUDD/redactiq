@@ -1,0 +1,671 @@
+{
+  "schema_version": 1,
+  "title": "Controlled coverage stress test",
+  "fps": 12.0,
+  "width": 640,
+  "height": 360,
+  "frame_count": 288,
+  "duration_seconds": 24.0,
+  "events": [
+    {
+      "first_frame": 51,
+      "last_frame": 51,
+      "frames": [
+        51
+      ],
+      "track_id": 2,
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 94,
+      "id": "temporal-1",
+      "start": 4.25,
+      "end": 4.333,
+      "review_start": 3.85,
+      "review_end": 4.733,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 156,
+      "last_frame": 164,
+      "frames": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "track_id": 6,
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 94,
+      "id": "temporal-4",
+      "start": 13.0,
+      "end": 13.75,
+      "review_start": 12.6,
+      "review_end": 14.15,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 123,
+      "last_frame": 125,
+      "frames": [
+        123,
+        124,
+        125
+      ],
+      "track_id": 4,
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 92,
+      "id": "temporal-3",
+      "start": 10.25,
+      "end": 10.5,
+      "review_start": 9.85,
+      "review_end": 10.9,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 195,
+      "last_frame": 197,
+      "frames": [
+        195,
+        196,
+        197
+      ],
+      "track_id": 7,
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 92,
+      "id": "temporal-5",
+      "start": 16.25,
+      "end": 16.5,
+      "review_start": 15.85,
+      "review_end": 16.9,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 265,
+      "last_frame": 270,
+      "frames": [
+        265,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "track_id": 9,
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 91,
+      "id": "temporal-7",
+      "start": 22.083,
+      "end": 22.583,
+      "review_start": 21.683,
+      "review_end": 22.983,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 87,
+      "last_frame": 89,
+      "frames": [
+        87,
+        88,
+        89
+      ],
+      "track_id": 3,
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 88,
+      "id": "temporal-2",
+      "start": 7.25,
+      "end": 7.5,
+      "review_start": 6.85,
+      "review_end": 7.9,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 226,
+      "last_frame": 237,
+      "frames": [
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "track_id": 8,
+      "sources": [
+        "detector",
+        "optical_flow"
+      ],
+      "peak_priority": 87,
+      "id": "temporal-6",
+      "start": 18.833,
+      "end": 19.833,
+      "review_start": 18.433,
+      "review_end": 20.233,
+      "kind": "Temporal coverage gap"
+    }
+  ],
+  "baseline_events": [
+    {
+      "first_frame": 51,
+      "last_frame": 51,
+      "frames": [
+        51
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 94,
+      "id": "baseline-1",
+      "start": 4.25,
+      "end": 4.333,
+      "review_start": 3.85,
+      "review_end": 4.733,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 156,
+      "last_frame": 164,
+      "frames": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 94,
+      "id": "baseline-4",
+      "start": 13.0,
+      "end": 13.75,
+      "review_start": 12.6,
+      "review_end": 14.15,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 123,
+      "last_frame": 125,
+      "frames": [
+        123,
+        124,
+        125
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 92,
+      "id": "baseline-3",
+      "start": 10.25,
+      "end": 10.5,
+      "review_start": 9.85,
+      "review_end": 10.9,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 195,
+      "last_frame": 197,
+      "frames": [
+        195,
+        196,
+        197
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 92,
+      "id": "baseline-5",
+      "start": 16.25,
+      "end": 16.5,
+      "review_start": 15.85,
+      "review_end": 16.9,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 265,
+      "last_frame": 270,
+      "frames": [
+        265,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 91,
+      "id": "baseline-7",
+      "start": 22.083,
+      "end": 22.583,
+      "review_start": 21.683,
+      "review_end": 22.983,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 87,
+      "last_frame": 89,
+      "frames": [
+        87,
+        88,
+        89
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 88,
+      "id": "baseline-2",
+      "start": 7.25,
+      "end": 7.5,
+      "review_start": 6.85,
+      "review_end": 7.9,
+      "kind": "Potential exposed face"
+    },
+    {
+      "first_frame": 227,
+      "last_frame": 235,
+      "frames": [
+        227,
+        228,
+        229,
+        231,
+        233,
+        235
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 87,
+      "id": "baseline-6",
+      "start": 18.917,
+      "end": 19.667,
+      "review_start": 18.517,
+      "review_end": 20.067,
+      "kind": "Potential exposed face"
+    }
+  ],
+  "config": {
+    "detector_threshold": 0.8,
+    "max_track_gap": 4,
+    "changed_pixel_threshold": 22,
+    "minimum_changed_fraction": 0.28,
+    "inner_crop": 0.65,
+    "threads": 2
+  },
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpus": 16,
+    "python": "3.10.1",
+    "opencv": "5.0.0",
+    "numpy": "2.2.6",
+    "execution": "CPU / OpenCV DNN",
+    "inference_threads": 2,
+    "ram_gib": 15.69,
+    "available_ram_gib_at_start": 3.32
+  },
+  "model": {
+    "name": "YuNet 2023mar",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "license": "MIT"
+  },
+  "inputs": {
+    "original_sha256": "3792123efc8f8842a585931dd9709bb67074531ac4302960d063192e9633b269",
+    "redacted_sha256": "0ee704b6a5c5c19500b525a08da41b70ee7a48425f55dac7e39cd050a2dadcc7"
+  },
+  "performance": {
+    "elapsed_seconds": 12.652,
+    "processing_fps": 22.76,
+    "detector_p50_ms": 24.21,
+    "detector_p95_ms": 37.58,
+    "peak_process_memory_mb": 150.4,
+    "review_seconds": 8.683
+  },
+  "limitations": [
+    "Flags indicate potential coverage gaps, not verified identity exposure.",
+    "A changed face region does not prove effective anonymization.",
+    "Fully missed faces can escape both methods; no plate, audio or text analysis.",
+    "Aligned constant-frame-rate pairs only. No compliance certification.",
+    "Detector score and priority are not calibrated privacy probabilities."
+  ],
+  "media": {
+    "original": "demo/original.mp4",
+    "redacted": "demo/redacted.mp4"
+  },
+  "scenes": [
+    {
+      "name": "Clean coverage",
+      "kind": "control",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "name": "Brief exposure",
+      "kind": "brief",
+      "start": 3.0,
+      "end": 6.0
+    },
+    {
+      "name": "Occlusion interruption",
+      "kind": "occlusion",
+      "start": 6.0,
+      "end": 9.0
+    },
+    {
+      "name": "Motion blur",
+      "kind": "motion",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "name": "Multiple moving subjects",
+      "kind": "multiple",
+      "start": 12.0,
+      "end": 15.0
+    },
+    {
+      "name": "Poor lighting",
+      "kind": "dark",
+      "start": 15.0,
+      "end": 18.0
+    },
+    {
+      "name": "Small face",
+      "kind": "small",
+      "start": 18.0,
+      "end": 21.0
+    },
+    {
+      "name": "Tracking interruption",
+      "kind": "gap",
+      "start": 21.0,
+      "end": 24.0
+    }
+  ],
+  "provenance": "Synthetic moving crops of the NASA Eileen Collins public-domain portrait. One identity; not representative bodycam footage.",
+  "evaluation": {
+    "baseline": {
+      "exposed_object_frames": 37,
+      "true_positive_object_frames": 31,
+      "missed_object_frames": 6,
+      "false_positive_predictions": 0,
+      "recall": 0.8378,
+      "event_recall": 1.0,
+      "events_caught": 7,
+      "ground_truth_events": 7,
+      "alert_segments": 7,
+      "review_seconds": 8.433,
+      "review_fraction": 0.3514,
+      "by_scene": {
+        "Clean coverage": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Brief exposure": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 1
+        },
+        "Occlusion interruption": {
+          "tp": 3,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 3
+        },
+        "Motion blur": {
+          "tp": 3,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 3
+        },
+        "Multiple moving subjects": {
+          "tp": 9,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 9
+        },
+        "Poor lighting": {
+          "tp": 3,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 3
+        },
+        "Small face": {
+          "tp": 6,
+          "fn": 6,
+          "fp": 0,
+          "exposed_object_frames": 12
+        },
+        "Tracking interruption": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 6
+        }
+      }
+    },
+    "temporal": {
+      "exposed_object_frames": 37,
+      "true_positive_object_frames": 37,
+      "missed_object_frames": 0,
+      "false_positive_predictions": 0,
+      "recall": 1.0,
+      "event_recall": 1.0,
+      "events_caught": 7,
+      "ground_truth_events": 7,
+      "alert_segments": 7,
+      "review_seconds": 8.683,
+      "review_fraction": 0.3618,
+      "by_scene": {
+        "Clean coverage": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Brief exposure": {
+          "tp": 1,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 1
+        },
+        "Occlusion interruption": {
+          "tp": 3,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 3
+        },
+        "Motion blur": {
+          "tp": 3,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 3
+        },
+        "Multiple moving subjects": {
+          "tp": 9,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 9
+        },
+        "Poor lighting": {
+          "tp": 3,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 3
+        },
+        "Small face": {
+          "tp": 12,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 12
+        },
+        "Tracking interruption": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 6
+        }
+      }
+    }
+  },
+  "natural_evaluation": {
+    "baseline": {
+      "exposed_object_frames": 19,
+      "true_positive_object_frames": 1,
+      "missed_object_frames": 18,
+      "false_positive_predictions": 0,
+      "recall": 0.0526,
+      "alert_segments": 1,
+      "review_seconds": 0.884,
+      "review_fraction": 0.0368,
+      "by_scene": {
+        "Clean coverage": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Brief exposure": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Occlusion interruption": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Motion blur": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Multiple moving subjects": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Poor lighting": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Small face": {
+          "tp": 1,
+          "fn": 18,
+          "fp": 0,
+          "exposed_object_frames": 19
+        },
+        "Tracking interruption": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        }
+      }
+    },
+    "temporal": {
+      "exposed_object_frames": 19,
+      "true_positive_object_frames": 18,
+      "missed_object_frames": 1,
+      "false_positive_predictions": 0,
+      "recall": 0.9474,
+      "alert_segments": 6,
+      "review_seconds": 3.55,
+      "review_fraction": 0.1479,
+      "by_scene": {
+        "Clean coverage": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Brief exposure": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Occlusion interruption": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Motion blur": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Multiple moving subjects": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Poor lighting": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        },
+        "Small face": {
+          "tp": 18,
+          "fn": 1,
+          "fp": 0,
+          "exposed_object_frames": 19
+        },
+        "Tracking interruption": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "exposed_object_frames": 0
+        }
+      }
+    }
+  },
+  "natural_evaluation_note": "Unmodified YuNet redaction on the same synthetic-motion clips. Exposures are labeled using the manually specified source face rectangle and the same pixel-change threshold. This is a geometric proxy, not an independent human privacy adjudication.",
+  "evaluation_note": "Controlled fault injection, 288 frames, one source identity; fixed defaults, no training or held-out generalization claim. Object-frame match IoU > 0.25. Event caught = at least one matched exposed frame. Review time is the union of padded alert windows, not measured human time saved."
+}

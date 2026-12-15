@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "title": "Office meeting \u00b7 catch the missing mask",
+  "fps": 12.0,
+  "width": 960,
+  "height": 540,
+  "frame_count": 144,
+  "duration_seconds": 12.0,
+  "events": [
+    {
+      "first_frame": 30,
+      "last_frame": 35,
+      "frames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "track_id": 2,
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 92,
+      "id": "temporal-2",
+      "start": 2.5,
+      "end": 3.0,
+      "review_start": 2.1,
+      "review_end": 3.4,
+      "kind": "Potential exposed face",
+      "focus": {
+        "original": "real/temporal-2-original.png",
+        "redacted": "real/temporal-2-redacted.png",
+        "before": "real/temporal-2-before.png"
+      }
+    },
+    {
+      "first_frame": 51,
+      "last_frame": 54,
+      "frames": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "track_id": 1,
+      "sources": [
+        "optical_flow"
+      ],
+      "peak_priority": 76,
+      "id": "temporal-3",
+      "start": 4.25,
+      "end": 4.583,
+      "review_start": 3.85,
+      "review_end": 4.983,
+      "kind": "Temporal coverage gap",
+      "focus": {
+        "original": "real/temporal-3-original.png",
+        "redacted": "real/temporal-3-redacted.png",
+        "before": "real/temporal-3-before.png"
+      }
+    },
+    {
+      "first_frame": 12,
+      "last_frame": 15,
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "track_id": 3,
+      "sources": [
+        "optical_flow"
+      ],
+      "peak_priority": 70,
+      "id": "temporal-1",
+      "start": 1.0,
+      "end": 1.333,
+      "review_start": 0.6,
+      "review_end": 1.733,
+      "kind": "Temporal coverage gap",
+      "focus": {
+        "original": "real/temporal-1-original.png",
+        "redacted": "real/temporal-1-redacted.png",
+        "before": "real/temporal-1-before.png"
+      }
+    }
+  ],
+  "baseline_events": [
+    {
+      "first_frame": 30,
+      "last_frame": 35,
+      "frames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "track_id": "independent",
+      "sources": [
+        "detector"
+      ],
+      "peak_priority": 92,
+      "id": "baseline-1",
+      "start": 2.5,
+      "end": 3.0,
+      "review_start": 2.1,
+      "review_end": 3.4,
+      "kind": "Potential exposed face"
+    }
+  ],
+  "config": {
+    "detector_threshold": 0.8,
+    "max_track_gap": 4,
+    "changed_pixel_threshold": 22,
+    "minimum_changed_fraction": 0.28,
+    "inner_crop": 0.65,
+    "threads": 2
+  },
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpus": 16,
+    "python": "3.10.1",
+    "opencv": "5.0.0",
+    "numpy": "2.2.6",
+    "execution": "CPU / OpenCV DNN",
+    "inference_threads": 2,
+    "ram_gib": 15.69,
+    "available_ram_gib_at_start": 2.88
+  },
+  "model": {
+    "name": "YuNet 2023mar",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "license": "MIT"
+  },
+  "inputs": {
+    "original_sha256": "c59a36fa659147749fec0cd3039ddfc18af6ff322417df823039407dcd659661",
+    "redacted_sha256": "a9d3bb05c9283eab18693e439b370c001bee40a1db4fdb051d5fe114a5f01f6d"
+  },
+  "performance": {
+    "elapsed_seconds": 8.451,
+    "processing_fps": 17.04,
+    "detector_p50_ms": 22.7,
+    "detector_p95_ms": 25.95,
+    "peak_process_memory_mb": 220.1,
+    "review_seconds": 3.566
+  },
+  "limitations": [
+    "Flags indicate potential coverage gaps, not verified identity exposure.",
+    "A changed face region does not prove effective anonymization.",
+    "Fully missed faces can escape both methods; no plate, audio or text analysis.",
+    "Aligned constant-frame-rate pairs only. No compliance certification.",
+    "Detector score and priority are not calibrated privacy probabilities.",
+    "Conservative hand-keyframed head masks supplement detector-assisted redaction. Only the 18 injected region-frames are scored; all-face privacy recall and precision are unknown.",
+    "Fault timing was selected after observing the detector. This demonstrates behavior and is not an unbiased performance estimate.",
+    "A profile or back of a head may remain identifying; the geometric score does not adjudicate recognizability.",
+    "Tracking is limited to four missed frames and can drift; no detector confidence or boxes were fabricated."
+  ],
+  "media": {
+    "original": "real/original.mp4",
+    "redacted": "real/redacted.mp4"
+  },
+  "scenes": [
+    {
+      "name": "Licensed office meeting \u00b7 deliberately injected mask failures",
+      "start": 0,
+      "end": 12
+    }
+  ],
+  "provenance": "Ketut Subiyanto / Pexels 4630106. Licensed stock footage, trimmed to 12 seconds, resized to 960\u00d7540 at 12 fps, no audio. Four participants; no endorsement implied.",
+  "source_url": "https://www.pexels.com/video/video-of-people-having-an-office-meeting-4630106/",
+  "license_url": "https://www.pexels.com/license/",
+  "source_sha256": "47c05e6637959455b6f74b57a2997e9f341bb251ef5fca937c24cba2a7ce1930",
+  "evaluation": {
+    "baseline": {
+      "exposed_object_frames": 18,
+      "true_positive_object_frames": 6,
+      "missed_object_frames": 12,
+      "false_positive_predictions": 0,
+      "recall": 0.3333,
+      "event_recall": 0.3333,
+      "events_caught": 1,
+      "ground_truth_events": 3,
+      "alert_segments": 1,
+      "review_seconds": 1.3,
+      "review_fraction": 0.1083,
+      "by_scene": {
+        "Licensed office meeting": {
+          "tp": 6,
+          "fn": 12,
+          "fp": 0,
+          "exposed_object_frames": 18
+        }
+      }
+    },
+    "temporal": {
+      "exposed_object_frames": 18,
+      "true_positive_object_frames": 14,
+      "missed_object_frames": 4,
+      "false_positive_predictions": 0,
+      "recall": 0.7778,
+      "event_recall": 1.0,
+      "events_caught": 3,
+      "ground_truth_events": 3,
+      "alert_segments": 3,
+      "review_seconds": 3.566,
+      "review_fraction": 0.2972,
+      "by_scene": {
+        "Licensed office meeting": {
+          "tp": 14,
+          "fn": 4,
+          "fp": 0,
+          "exposed_object_frames": 18
+        }
+      }
+    }
+  },
+  "evaluation_note": "Selected demonstration, not a held-out benchmark. Three deliberate mask-removal intervals; 18 labeled region-frames. Locations were hand-checked after inspecting model behavior. Match IoU > 0.25. False flags below mean predictions outside these injected regions; they require visual adjudication because other natural redactor misses are not exhaustively labeled. No real-world accuracy claim.",
+  "injected_faults": [
+    {
+      "id": "profile",
+      "name": "A brief profile exposure",
+      "start_frame": 12,
+      "end_frame": 20,
+      "box": [
+        164,
+        150,
+        135,
+        180
+      ],
+      "object_id": "foreground-left"
+    },
+    {
+      "id": "front",
+      "name": "A visible face loses its mask",
+      "start_frame": 30,
+      "end_frame": 36,
+      "box": [
+        604,
+        174,
+        95,
+        105
+      ],
+      "object_id": "center-right"
+    },
+    {
+      "id": "turn",
+      "name": "Head turn interrupts detection",
+      "start_frame": 51,
+      "end_frame": 55,
+      "box": [
+        310,
+        166,
+        58,
+        91
+      ],
+      "object_id": "center-left"
+    }
+  ],
+  "featured_event_id": "temporal-1",
+  "featured_frame": 12
+}
