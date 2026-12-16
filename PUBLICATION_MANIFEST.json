@@ -176,8 +176,8 @@
   },
   {
     "path": "web/dist/index.html",
-    "bytes": 16448,
-    "sha256": "3c0b678ca8cd2a6cc07200d485d499f8660e1365b83e719e7a110c0ff24ea48f"
+    "bytes": 16465,
+    "sha256": "10a140a1e7b706039dbd4cf18e3ba7eb13314fe34681a6870d2a88c4566a9f09"
   },
   {
     "path": "web/dist/real/analysis.json",
