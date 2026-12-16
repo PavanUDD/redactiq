@@ -176,8 +176,8 @@
   },
   {
     "path": "web/dist/index.html",
-    "bytes": 15627,
-    "sha256": "acb16ee63e4dbae16f7eccbeafac31c5854c85640d271234fdc3e0f64fa21f2a"
+    "bytes": 16448,
+    "sha256": "3c0b678ca8cd2a6cc07200d485d499f8660e1365b83e719e7a110c0ff24ea48f"
   },
   {
     "path": "web/dist/real/analysis.json",
@@ -246,7 +246,7 @@
   },
   {
     "path": "web/dist/style.css",
-    "bytes": 16588,
-    "sha256": "326e4eea08619393bb2a488ee7b07bfa1a7aa9d4813e28fa41c065927747ef00"
+    "bytes": 19109,
+    "sha256": "51a2c99320839fa69b4afb20f2e3edc2b89473649acf5508555c6ca7c5052390"
   }
 ]
